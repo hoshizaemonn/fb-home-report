@@ -24,7 +24,7 @@ h2{font-size:17px;margin:34px 0 12px;color:var(--navy);border-left:4px solid var
 .kpi .n{font-size:12px;color:var(--sub)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal;min-width:7.5em}
+th:first-child,td:first-child{text-align:left;white-space:nowrap}
 th{color:var(--sub);font-weight:600;font-size:12.5px}
 tr.me td{background:rgba(26,102,184,.10);font-weight:700}
 .scroll{overflow-x:auto}
@@ -41,7 +41,7 @@ tr.me td{background:rgba(26,102,184,.10);font-weight:700}
 .tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--sub);margin-left:6px}
 .ok{color:var(--ok)}.warn{color:var(--warn)}.ng{color:var(--ng)}
 ul{padding-left:20px}
-@media (max-width:520px){h1{font-size:19px}.bars .row{grid-template-columns:128px 1fr 50px;font-size:12px}.fun .step{grid-template-columns:92px 1fr 70px}}
+@media (max-width:520px){h1{font-size:19px}.bars .row{grid-template-columns:138px 1fr 50px;font-size:12px}.bars .lb{white-space:nowrap}.scroll::before{content:"表は横に動かして見られます →";display:block;font-size:11.5px;color:var(--sub);text-align:right;margin-bottom:4px}.fun .step{grid-template-columns:92px 1fr 70px}}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0}
 .gal figure{margin:0}.gal img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
 .gal figcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
@@ -150,13 +150,13 @@ ul{padding-left:20px}
 <div class="card scroll">
 <table>
 <tr><th>配信</th><th>期間</th><th>消化</th><th>表示</th><th>クリック</th><th>クリック単価</th><th>ページが開いた</th><th>資料請求</th></tr>
-<tr><td>第2弾（7/18-19）</td><td>2日</td><td>¥4,227</td><td>1,464</td><td>31</td><td>¥136</td><td>27</td><td>0</td></tr>
-<tr><td>お盆（8/13-16）</td><td>4日</td><td>¥5,762</td><td>1,722</td><td>49</td><td>¥118</td><td>―</td><td>1</td></tr>
-<tr><td>テスト（9/4-6）</td><td>3日</td><td>¥1,997</td><td>877</td><td>18</td><td>¥111</td><td>―</td><td>1</td></tr>
-<tr><td>スポーツの日（10/10-12）</td><td>3日</td><td>¥5,864</td><td>2,428</td><td>53</td><td>¥111</td><td>43</td><td>1</td></tr>
-<tr><td>週末（10/24-25）</td><td>2日</td><td>¥3,868</td><td>1,508</td><td>18</td><td>¥215</td><td>8</td><td>0</td></tr>
-<tr><td>3連休（11/21-23）</td><td>3日</td><td>¥9,821</td><td>4,124</td><td>109</td><td>¥90</td><td>94</td><td>1</td></tr>
-<tr class="me"><td>今回 クリスマス（12/19-20）</td><td>2日</td><td>¥9,835</td><td>2,183</td><td>36</td><td>¥273</td><td>29</td><td>1</td></tr>
+<tr><td>第2弾<br>（7/18-19）</td><td>2日</td><td>¥4,227</td><td>1,464</td><td>31</td><td>¥136</td><td>27</td><td>0</td></tr>
+<tr><td>お盆<br>（8/13-16）</td><td>4日</td><td>¥5,762</td><td>1,722</td><td>49</td><td>¥118</td><td>―</td><td>1</td></tr>
+<tr><td>テスト<br>（9/4-6）</td><td>3日</td><td>¥1,997</td><td>877</td><td>18</td><td>¥111</td><td>―</td><td>1</td></tr>
+<tr><td>スポーツの日<br>（10/10-12）</td><td>3日</td><td>¥5,864</td><td>2,428</td><td>53</td><td>¥111</td><td>43</td><td>1</td></tr>
+<tr><td>週末<br>（10/24-25）</td><td>2日</td><td>¥3,868</td><td>1,508</td><td>18</td><td>¥215</td><td>8</td><td>0</td></tr>
+<tr><td>3連休<br>（11/21-23）</td><td>3日</td><td>¥9,821</td><td>4,124</td><td>109</td><td>¥90</td><td>94</td><td>1</td></tr>
+<tr class="me"><td>今回 クリスマス<br>（12/19-20）</td><td>2日</td><td>¥9,835</td><td>2,183</td><td>36</td><td>¥273</td><td>29</td><td>1</td></tr>
 </table>
 <p class="note">配信ごとに、期間・地域・動画が違うため、そのまま優劣は付けられません。シルバーウィーク（9/19-23）は目標が「クリック」だったため、この表から外しています。お盆・テストは、ページが開いた回数の記録がありません。</p>
 </div>
@@ -174,12 +174,12 @@ ul{padding-left:20px}
 <div class="card scroll">
 <table>
 <tr><th>項目</th><th>12/19（土）</th><th>12/20（日）</th><th>合計</th></tr>
-<tr><td>訪問（セッション）</td><td>26</td><td>17</td><td>43</td></tr>
-<tr><td>しっかり見た訪問（10秒以上など）</td><td>10（38%）</td><td>3（18%）</td><td>13（30%）</td></tr>
+<tr><td>訪問</td><td>26</td><td>17</td><td>43</td></tr>
+<tr><td>しっかり見た訪問</td><td>10（38%）</td><td>3（18%）</td><td>13（30%）</td></tr>
 <tr><td>平均の滞在時間</td><td>約84秒</td><td>約10秒</td><td>―</td></tr>
 <tr><td>資料請求の完了</td><td>1</td><td>0</td><td>1</td></tr>
 </table>
-<p class="note">リンク先はトップページ（fb-home.jp）です。広告から来た訪問だけを数えています。</p>
+<p class="note">リンク先はトップページ（fb-home.jp）です。広告から来た訪問だけを数えています。「しっかり見た訪問」は、10秒以上見た訪問などです。</p>
 </div>
 <div class="card">
 <b>ここから分かること</b>
