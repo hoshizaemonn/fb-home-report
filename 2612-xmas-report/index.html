@@ -24,11 +24,11 @@ h2{font-size:17px;margin:34px 0 12px;color:var(--navy);border-left:4px solid var
 .kpi .n{font-size:12px;color:var(--sub)}
 table{width:100%;border-collapse:collapse;font-size:13.5px}
 th,td{padding:8px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
-th:first-child,td:first-child{text-align:left;white-space:normal}
+th:first-child,td:first-child{text-align:left;white-space:normal;min-width:7.5em}
 th{color:var(--sub);font-weight:600;font-size:12.5px}
 tr.me td{background:rgba(26,102,184,.10);font-weight:700}
 .scroll{overflow-x:auto}
-.bars .row{display:grid;grid-template-columns:132px 1fr 70px;gap:8px;align-items:center;margin:7px 0;font-size:13px}
+.bars .row{display:grid;grid-template-columns:168px 1fr 70px;gap:8px;align-items:center;margin:7px 0;font-size:13px}
 .bars .t{height:20px;background:var(--line);border-radius:4px;overflow:hidden}
 .bars .t i{display:block;height:100%;background:var(--bar)}
 .bars .row.me .t i{background:var(--hi)}
@@ -41,7 +41,7 @@ tr.me td{background:rgba(26,102,184,.10);font-weight:700}
 .tag{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);color:var(--sub);margin-left:6px}
 .ok{color:var(--ok)}.warn{color:var(--warn)}.ng{color:var(--ng)}
 ul{padding-left:20px}
-@media (max-width:520px){.bars .row{grid-template-columns:96px 1fr 58px}.fun .step{grid-template-columns:92px 1fr 70px}}
+@media (max-width:520px){h1{font-size:19px}.bars .row{grid-template-columns:128px 1fr 50px;font-size:12px}.fun .step{grid-template-columns:92px 1fr 70px}}
 .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:10px 0}
 .gal figure{margin:0}.gal img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line);display:block}
 .gal figcaption{font-size:12.5px;color:var(--sub);margin-top:6px;line-height:1.6}
@@ -66,7 +66,7 @@ ul{padding-left:20px}
 <h2>今回の数字（合計）</h2>
 <div class="kpis">
 <div class="kpi"><div class="l">消化金額</div><div class="v">¥9,835</div><div class="n">予算の98%</div></div>
-<div class="kpi"><div class="l">表示された回数</div><div class="v">2,183</div><div class="n">リーチ1,619人・平均1.35回</div></div>
+<div class="kpi"><div class="l">表示された回数</div><div class="v">2,183</div><div class="n">1,619人・平均1.35回</div></div>
 <div class="kpi"><div class="l">リンククリック</div><div class="v">36</div><div class="n">クリック率 1.65%</div></div>
 <div class="kpi"><div class="l">1クリックの単価</div><div class="v">¥273</div><div class="n">過去 ¥90〜215</div></div>
 <div class="kpi"><div class="l">ページが開いた</div><div class="v">29</div><div class="n">クリックの81%</div></div>
@@ -109,7 +109,8 @@ ul{padding-left:20px}
 <p class="note">35〜54歳で、クリック36回のうち25回（約7割）でした。性別では、女性が22回（ページが開いた19回）、男性が14回（同10回）です。クリックが多かった時間帯は18時台（6回）、12時台と17時台（各4回）で、資料請求をいただいたのは12時台でした。</p>
 </div>
 
-<h2>過去の配信との比べ（Instagram・資料請求目標）</h2>
+<h2>過去の配信との比べ</h2>
+<p class="note">Instagramで、資料請求を目標にした配信どうしを並べています。</p>
 <div class="card">
 <b>3秒以上見られた割合（高いほど良い）</b>
 <div class="bars">
